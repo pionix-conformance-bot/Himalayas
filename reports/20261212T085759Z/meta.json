@@ -1,0 +1,191 @@
+{
+  "ts": "20261212T085759Z",
+  "date": "2026-12-12T09:02:14Z",
+  "pointer": "testing/stable-2026.10",
+  "commit": "1519aa6d48d4fc748caf9185ea438212bab7ddf1",
+  "summary": null,
+  "cycles": [
+    {
+      "name": "dc-full-ocpp",
+      "mode": "dc",
+      "config": "config-test-conformance-dc-full-ocpp.yaml",
+      "html": true,
+      "summary": {
+        "tests": 484,
+        "passed": 483,
+        "failed": 0,
+        "skipped": 1
+      }
+    },
+    {
+      "name": "ac-basic",
+      "mode": "ac",
+      "config": "config-test-conformance-ac-basic.yaml",
+      "html": true,
+      "summary": {
+        "tests": 16,
+        "passed": 16,
+        "failed": 0,
+        "skipped": 0
+      }
+    },
+    {
+      "name": "ac-full-ocpp",
+      "mode": "ac",
+      "config": "config-test-conformance-ac-full-ocpp.yaml",
+      "html": true,
+      "summary": {
+        "tests": 194,
+        "passed": 194,
+        "failed": 0,
+        "skipped": 0
+      }
+    },
+    {
+      "name": "ac-dc100",
+      "mode": "ac",
+      "config": "config-test-conformance-ac-dc100.yaml",
+      "html": true,
+      "summary": {
+        "tests": 5,
+        "passed": 4,
+        "failed": 0,
+        "skipped": 1
+      }
+    }
+  ],
+  "coverage": {
+    "total": {
+      "files": 729,
+      "line_covered": 27023,
+      "line_total": 72438,
+      "function_covered": 3775,
+      "function_total": 9086,
+      "line_pct": 37.3,
+      "function_pct": 41.5
+    },
+    "components": [
+      {
+        "files": 42,
+        "line_covered": 3913,
+        "line_total": 5790,
+        "function_covered": 435,
+        "function_total": 586,
+        "line_pct": 67.6,
+        "function_pct": 74.2,
+        "name": "EvseManager",
+        "in_total": true
+      },
+      {
+        "files": 20,
+        "line_covered": 1041,
+        "line_total": 2375,
+        "function_covered": 126,
+        "function_total": 225,
+        "line_pct": 43.8,
+        "function_pct": 56,
+        "name": "Evse15118D20 (module)",
+        "in_total": true
+      },
+      {
+        "files": 48,
+        "line_covered": 1370,
+        "line_total": 1933,
+        "function_covered": 196,
+        "function_total": 261,
+        "line_pct": 70.9,
+        "function_pct": 75.1,
+        "name": "libiso15118 DIN 70121",
+        "in_total": true
+      },
+      {
+        "files": 72,
+        "line_covered": 2446,
+        "line_total": 4020,
+        "function_covered": 313,
+        "function_total": 458,
+        "line_pct": 60.8,
+        "function_pct": 68.3,
+        "name": "libiso15118 ISO 15118-2",
+        "in_total": true
+      },
+      {
+        "files": 107,
+        "line_covered": 3013,
+        "line_total": 10182,
+        "function_covered": 402,
+        "function_total": 1164,
+        "line_pct": 29.6,
+        "function_pct": 34.5,
+        "name": "libiso15118 ISO 15118-20",
+        "in_total": true
+      },
+      {
+        "files": 49,
+        "line_covered": 2078,
+        "line_total": 3139,
+        "function_covered": 323,
+        "function_total": 441,
+        "line_pct": 66.2,
+        "function_pct": 73.2,
+        "name": "libiso15118 common",
+        "in_total": true
+      },
+      {
+        "files": 53,
+        "line_covered": 1736,
+        "line_total": 3841,
+        "function_covered": 362,
+        "function_total": 693,
+        "line_pct": 45.2,
+        "function_pct": 52.2,
+        "name": "EvseSlac + libslac",
+        "in_total": true
+      },
+      {
+        "files": 285,
+        "line_covered": 9321,
+        "line_total": 35910,
+        "function_covered": 1317,
+        "function_total": 4687,
+        "line_pct": 26,
+        "function_pct": 28.1,
+        "name": "OCPPmulti + libocpp 2.x",
+        "in_total": true
+      },
+      {
+        "files": 22,
+        "line_covered": 963,
+        "line_total": 3028,
+        "function_covered": 131,
+        "function_total": 327,
+        "line_pct": 31.8,
+        "function_pct": 40.1,
+        "name": "EvseSecurity + evse_security",
+        "in_total": true
+      },
+      {
+        "files": 12,
+        "line_covered": 536,
+        "line_total": 1348,
+        "function_covered": 83,
+        "function_total": 143,
+        "line_pct": 39.8,
+        "function_pct": 58,
+        "name": "Auth",
+        "in_total": true
+      },
+      {
+        "files": 19,
+        "line_covered": 606,
+        "line_total": 872,
+        "function_covered": 87,
+        "function_total": 101,
+        "line_pct": 69.5,
+        "function_pct": 86.1,
+        "name": "Energy management",
+        "in_total": true
+      }
+    ]
+  }
+}
